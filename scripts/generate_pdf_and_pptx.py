@@ -4,7 +4,7 @@ generate_pdf_and_pptx.py
 Generates:
 1. reports/milestone_2_report.pdf (Comprehensive PDF document)
 2. reports/milestone_2_presentation.pptx (Milestone progress slide deck with embedded EDA figures)
-Author: Priyanshu Yadav (S25CSEU0725)
+Author: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24
 Project: GitHub Project Issue Classifier
 """
 
@@ -83,7 +83,7 @@ def generate_pdf(output_pdf_path: str):
     story.append(
         Paragraph(
             "<b>Milestone 2 Report:</b> Dataset Collection, Preprocessing & Exploratory Data Analysis (EDA)<br/>"
-            "<b>Author:</b> Priyanshu Yadav (S25CSEU0725) | Batch-25 | Date: October 15, 2026",
+            "<b>Team:</b> Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24 | Date: October 15, 2026",
             subtitle_style,
         )
     )
@@ -216,7 +216,7 @@ def generate_pptx(output_pptx_path: str):
     p2.space_before = Pt(10)
 
     p3 = tf1.add_paragraph()
-    p3.text = "Candidate: Priyanshu Yadav (S25CSEU0725) | Batch-25\nCollege Progress Report & Mid-Term Viva Presentation"
+    p3.text = "Team: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24\nCollege Progress Report & Mid-Term Viva Presentation"
     p3.font.size = Pt(14)
     p3.font.color.rgb = RGBColor(0x71, 0x80, 0x96)
     p3.space_before = Pt(25)

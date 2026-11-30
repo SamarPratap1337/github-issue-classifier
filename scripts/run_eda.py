@@ -2,7 +2,7 @@
 run_eda.py
 ==========
 Milestone 2 - Task 6: Exploratory Data Analysis & Visualization
-Author: Priyanshu Yadav (S25CSEU0725)
+Author: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24
 Project: GitHub Project Issue Classifier
 
 This script loads the raw and processed GitHub issues datasets, computes
@@ -477,7 +477,7 @@ def generate_all_eda(
     print("Writing EDA Summary report to:", summary_path)
     with open(summary_path, "w", encoding="utf-8") as f:
         f.write("# Milestone 2: Exploratory Data Analysis (EDA) Summary\n\n")
-        f.write("**Author:** Priyanshu Yadav (S25CSEU0725)  \n")
+        f.write("**Team:** Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24  \n")
         f.write("**Project:** GitHub Project Issue Classifier  \n")
         f.write("**Dataset:** `huggingface/datasets` GitHub Issues Dataset (via `helmo/github-issues`)  \n\n")
 

@@ -2,7 +2,7 @@
 inspect_dataset.py
 ==================
 Milestone 2 - Task 1 & Task 3: Data Source Verification & Data Quality Audit
-Author: Priyanshu Yadav (S25CSEU0725)
+Author: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24
 Project: GitHub Project Issue Classifier
 
 This script loads the raw GitHub issues dataset, audits data quality,

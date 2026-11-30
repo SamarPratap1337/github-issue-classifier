@@ -1,7 +1,7 @@
 # Milestone 2 Progress Report: Dataset Collection, Preprocessing & EDA
 
 **Project Name:** GitHub Project Issue Classifier: AI-Powered Issue Classification, Prioritization & Routing System  
-**Author:** Priyanshu Yadav (S25CSEU0725) | Batch-25  
+**Team:** Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24  
 **Institution:** College Progress Report / Mid-Term Viva Deliverable  
 **Date:** October 15, 2026  
 **Status:** Complete & Verified  

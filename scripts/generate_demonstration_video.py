@@ -4,7 +4,7 @@ scripts/generate_demonstration_video.py
 Generates an HD 1080p (1920x1080 @ 30fps) Project Demonstration Walkthrough Video
 for the Statistical Machine Learning Final Project Milestone 3 Submission.
 Uploads the resulting MP4 video directly to the public GitHub Release v1.0.0.
-Author: Priyanshu Yadav (S25CSEU0725) | Batch-25
+Author: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24
 """
 
 import os
@@ -73,8 +73,8 @@ def draw_header(draw, fonts, category, title):
     draw.text((135, 24), category.upper(), font=fonts["mono_small"], fill=(96, 165, 250))
     draw.text((135, 48), title, font=fonts["heading"], fill=(255, 255, 255))
 
-    # Candidate tag
-    draw.text((1400, 38), "Priyanshu Yadav (S25CSEU0725) | Batch-25", font=fonts["subtitle"], fill=(148, 163, 184))
+    # Team tag
+    draw.text((1200, 38), "Team: Samar Pratap, Dushyant Rar, Dhruv Gupta | Batch-24", font=fonts["subtitle"], fill=(148, 163, 184))
 
 
 def draw_footer(draw, fonts, scene_idx, total_scenes):
@@ -103,10 +103,10 @@ def render_scene_1(fonts):
     draw.text((180, 250), "GitHub Project Issue Classifier", font=fonts["title"], fill=(255, 255, 255))
     draw.text((180, 315), "AI-Powered Issue Classification, Prioritization & Routing System", font=fonts["subtitle"], fill=(96, 165, 250))
 
-    # Author Credentials Card
-    draw.rounded_rectangle([(180, 380), (1050, 480)], radius=10, fill=(9, 14, 26), outline=(31, 41, 61), width=1)
-    draw.text((210, 400), "Candidate Name:  Priyanshu Yadav", font=fonts["body_bold"], fill=(248, 250, 252))
-    draw.text((210, 435), "Student ID / Batch:  S25CSEU0725  |  Batch-25  |  Submission Date: November 22, 2026", font=fonts["body"], fill=(148, 163, 184))
+    # Team Credentials Card
+    draw.rounded_rectangle([(180, 380), (1280, 480)], radius=10, fill=(9, 14, 26), outline=(31, 41, 61), width=1)
+    draw.text((210, 400), "Team:  Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718)", font=fonts["body_bold"], fill=(248, 250, 252))
+    draw.text((210, 435), "Batch: Batch-24  |  Course: Statistical Machine Learning  |  Submission Date: November 2026", font=fonts["body"], fill=(148, 163, 184))
 
     # Key Highlights
     draw.text((180, 520), "Project Architecture & Key Highlights:", font=fonts["heading"], fill=(255, 255, 255))
@@ -525,8 +525,8 @@ def render_scene_8(fonts):
     draw.text((1140, 735), "Open Public Deliverables:", font=fonts["heading"], fill=(96, 165, 250))
     draw.text((1140, 785), "GitHub Repository: https://github.com/priyanshuyadav-224/GitHub-issue-identifier", font=fonts["mono_small"], fill=(255, 255, 255))
     draw.text((1140, 825), "Public Release Tag: https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/tag/v1.0.0", font=fonts["mono_small"], fill=(255, 255, 255))
-    draw.text((1140, 865), "Technical Report (PDF): reports/S25CSEU0725_Milestone_3_Report.pdf (0.66 MB)", font=fonts["small"], fill=(203, 213, 225))
-    draw.text((1140, 900), "Project Presentation (PPTX): reports/S25CSEU0725_Milestone_3_Presentation.pptx (14 slides)", font=fonts["small"], fill=(203, 213, 225))
+    draw.text((1140, 865), "Technical Report (PDF): reports/S25CSEU0716_Milestone_3_Report.pdf (0.66 MB)", font=fonts["small"], fill=(203, 213, 225))
+    draw.text((1140, 900), "Project Presentation (PPTX): reports/S25CSEU0716_Milestone_3_Presentation.pptx (14 slides)", font=fonts["small"], fill=(203, 213, 225))
     draw.text((1140, 935), "Demonstration Video (MP4): Attached to Public GitHub Release (Open Access)", font=fonts["small"], fill=(52, 211, 153))
 
     return img

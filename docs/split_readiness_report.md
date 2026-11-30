@@ -1,6 +1,6 @@
 # Dataset Split Readiness Assessment Report
 
-**Author:** Priyanshu Yadav (S25CSEU0725)  
+**Team:** Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24  
 **Project:** GitHub Project Issue Classifier  
 **Target Evaluated Dataset:** `c:/Projects/data/processed/github_issues_supervised.parquet` (1,459 supervised records)  
 

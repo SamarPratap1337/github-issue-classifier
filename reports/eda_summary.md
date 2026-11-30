@@ -1,6 +1,6 @@
 # Milestone 2: Exploratory Data Analysis (EDA) Summary
 
-**Author:** Priyanshu Yadav (S25CSEU0725)  
+**Team:** Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24  
 **Project:** GitHub Project Issue Classifier  
 **Dataset:** `huggingface/datasets` GitHub Issues Dataset (via `helmo/github-issues`)  
 

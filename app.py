@@ -538,7 +538,7 @@ if __name__ == "__main__":
 
     print("\n" + "=" * 76, flush=True)
     print("  GitTriage AI - Statistical Machine Learning Platform", flush=True)
-    print("  Final Project Demonstration Console | Candidate: Priyanshu Yadav (S25CSEU0725)", flush=True)
+    print("  Final Project Demonstration Console | Team: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24", flush=True)
     print("=" * 76, flush=True)
     print(f"  [STATUS] Production WSGI Server (Waitress) active on: {url}", flush=True)
     print("  [BROWSER] Automatically launching dashboard in your default browser...", flush=True)

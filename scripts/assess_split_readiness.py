@@ -64,7 +64,7 @@ def assess_splits(supervised_path: str, output_report: str):
     os.makedirs(os.path.dirname(output_report), exist_ok=True)
     with open(output_report, "w", encoding="utf-8") as f:
         f.write("# Dataset Split Readiness Assessment Report\n\n")
-        f.write("**Author:** Priyanshu Yadav (S25CSEU0725)  \n")
+        f.write("**Team:** Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24  \n")
         f.write("**Project:** GitHub Project Issue Classifier  \n")
         f.write(f"**Target Evaluated Dataset:** `{supervised_path}` ({total_records:,} supervised records)  \n\n")
 

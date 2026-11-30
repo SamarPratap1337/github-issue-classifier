@@ -2,10 +2,10 @@
 scripts/generate_milestone3_artifacts.py
 ========================================
 Generates Milestone 3 Final Submission Deliverables:
-1. reports/S25CSEU0725_Milestone_3_Report.pdf (Academic Technical Report, < 10MB)
-2. reports/S25CSEU0725_Milestone_3_Presentation.pptx (14 Slides, < 10MB)
+1. reports/S25CSEU0716_Milestone_3_Report.pdf (Academic Technical Report, < 10MB)
+2. reports/S25CSEU0716_Milestone_3_Presentation.pptx (14 Slides, < 10MB)
 3. Mirrored copies to reports/milestone_3_report.pdf and reports/milestone_3_presentation.pptx
-Author: Priyanshu Yadav (S25CSEU0725) | Batch-25 | Course: Statistical Machine Learning
+Team: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch-24 | Course: Statistical Machine Learning
 """
 
 import os
@@ -142,7 +142,7 @@ def build_pdf_report(pdf_path: str, metrics_path: str):
     story.append(Paragraph("AI-Powered Issue Classification, Prioritization & Routing System", subtitle_style))
     story.append(Paragraph(
         "Course: Statistical Machine Learning | Final Project Milestone 3 Submission Report<br/>"
-        "Candidate: Priyanshu Yadav | Enrollment No: S25CSEU0725 | Batch: Batch-25 | Date: November 22, 2026",
+        "Team Members: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718) | Batch: Batch-24 | Date: November 2026",
         meta_style
     ))
     story.append(HRFlowable(width="100%", thickness=1.5, color=colors.HexColor("#1e3a8a"), spaceAfter=10))
@@ -382,11 +382,18 @@ def build_pptx_deck(pptx_path: str, metrics_path: str):
     p3.space_before = Pt(16)
 
     p4 = tf.add_paragraph()
-    p4.text = "Candidate: Priyanshu Yadav | Enrollment No: S25CSEU0725 | Batch: Batch-25 | Date: November 22, 2026"
+    p4.text = "Team Members: Samar Pratap (S25CSEU0716), Dushyant Rar (S25CSEU0028), Dhruv Gupta (S25CSEU0718)"
     p4.font.size = Pt(13)
     p4.font.bold = True
     p4.font.color.rgb = DARK_NAVY
     p4.space_before = Pt(12)
+
+    p5 = tf.add_paragraph()
+    p5.text = "Batch: Batch-24 | Course: Statistical Machine Learning | Date: November 2026"
+    p5.font.size = Pt(12)
+    p5.font.bold = True
+    p5.font.color.rgb = ACCENT_BLUE
+    p5.space_before = Pt(6)
 
     # SLIDE 2: Problem Statement & Motivation
     s2 = prs.slides.add_slide(blank_layout)
@@ -756,13 +763,13 @@ def main():
     metrics_path = "reports/model_evaluation_metrics.json"
 
     # 1. Generate ReportLab PDF
-    pdf_primary = "reports/S25CSEU0725_Milestone_3_Report.pdf"
+    pdf_primary = "reports/S25CSEU0716_Milestone_3_Report.pdf"
     pdf_mirror = "reports/milestone_3_report.pdf"
     build_pdf_report(pdf_primary, metrics_path)
     shutil.copyfile(pdf_primary, pdf_mirror)
 
     # 2. Generate PPTX Slide Deck (14 slides, exactly in range 10-20)
-    pptx_primary = "reports/S25CSEU0725_Milestone_3_Presentation.pptx"
+    pptx_primary = "reports/S25CSEU0716_Milestone_3_Presentation.pptx"
     pptx_mirror = "reports/milestone_3_presentation.pptx"
     build_pptx_deck(pptx_primary, metrics_path)
     shutil.copyfile(pptx_primary, pptx_mirror)

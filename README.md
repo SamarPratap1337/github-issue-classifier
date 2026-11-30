@@ -2,7 +2,7 @@
 
 **AI-Powered Issue Classification, Prioritization & Routing System**  
 *Statistical Machine Learning & Natural Language Processing*  
-**Candidate:** Priyanshu Yadav (`S25CSEU0725`) | Batch-25  
+**Team Members:** Samar Pratap (`S25CSEU0716`), Dushyant Rar (`S25CSEU0028`), Dhruv Gupta (`S25CSEU0718`) | Batch-24  
 
 ---
 
@@ -18,8 +18,8 @@ This project develops an interpretable, reproducible machine learning system tha
 - **GitHub Repository (Public):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier](https://github.com/priyanshuyadav-224/GitHub-issue-identifier)
 - **Project Demonstration Video (Direct Open MP4):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/project_demonstration_walkthrough.mp4](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/project_demonstration_walkthrough.mp4)
 - **Public Release Page:** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/tag/v1.0.0](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/tag/v1.0.0)
-- **Technical Report (PDF, 0.66 MB):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0725_Milestone_3_Report.pdf](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0725_Milestone_3_Report.pdf)
-- **Project Presentation (PPTX, 14 Slides):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0725_Milestone_3_Presentation.pptx](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0725_Milestone_3_Presentation.pptx)
+- **Technical Report (PDF, 0.66 MB):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0716_Milestone_3_Report.pdf](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0716_Milestone_3_Report.pdf)
+- **Project Presentation (PPTX, 14 Slides):** [https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0716_Milestone_3_Presentation.pptx](https://github.com/priyanshuyadav-224/GitHub-issue-identifier/releases/download/v1.0.0/S25CSEU0716_Milestone_3_Presentation.pptx)
 
 ---
 
@@ -76,8 +76,8 @@ Applied to 1,493 unlabeled historical issues to uncover latent problem categorie
 │   │   ├── fig13_confusion_matrices.png
 │   │   └── fig15_kmeans_cluster_projection.png
 │   ├── model_evaluation_metrics.json           # Complete machine-readable benchmark report
-│   ├── S25CSEU0725_Milestone_3_Report.pdf      # Formal technical report (< 10 MB)
-│   └── S25CSEU0725_Milestone_3_Presentation.pptx # Slide deck (14 slides, < 10 MB)
+│   ├── S25CSEU0716_Milestone_3_Report.pdf      # Formal technical report (< 10 MB)
+│   └── S25CSEU0716_Milestone_3_Presentation.pptx # Slide deck (14 slides, < 10 MB)
 ├── scripts/
 │   ├── inspect_dataset.py                      # Data quality & schema audit
 │   ├── preprocess_dataset.py                   # Preprocessing & leakage firewall
